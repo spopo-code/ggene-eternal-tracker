@@ -1,5 +1,19 @@
 [
   {
+    "weekKey": "2026-12-07",
+    "generatedAt": "2026-12-06T20:03:30.126Z",
+    "videoCount": 156,
+    "channelCount": 74,
+    "topChannels": [
+      "NottinTV(10本)",
+      "芸人 西島永悟のゲーム雑談チャンネル(9本)",
+      "ジージェネ反応ドック(9本)",
+      "Fried potato Great!!!(8本)",
+      "TATSUYA GAMES(6本)"
+    ],
+    "summary": "今週(直近7日間)は 156本 の関連動画を検知しました(投稿チャンネル数: 74)。"
+  },
+  {
     "weekKey": "2026-11-30",
     "generatedAt": "2026-11-29T17:29:32.333Z",
     "videoCount": 193,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:32:57.748Z",
+  "generatedAt": "2026-12-06T20:03:30.272Z",
   "totalWikiUpdatesTracked": 13,
   "totalVideosTracked": 200,
   "wikiUpdateInterval": {
@@ -8,9 +8,9 @@
     "sampleSize": 12
   },
   "gachaUpdateInterval": {
-    "averageDays": 0.2,
+    "averageDays": 0.1,
     "medianDays": 0,
-    "sampleSize": 52
+    "sampleSize": 56
   },
   "weeklyVideoCounts": [
     0,
@@ -19,7 +19,7 @@
     0,
     0,
     0,
-    42,
-    158
+    44,
+    156
   ]
 }
